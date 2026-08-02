@@ -53,10 +53,15 @@ Returns `{"status": "ok"}`. Useful for uptime checks.
 
 Interactive Swagger UI — try the API directly from your browser.
 
+## Live demo
+
+- API: https://content-moderation-api-t7xy.onrender.com
+- Interactive docs: https://content-moderation-api-t7xy.onrender.com/docs
+
 ## Example
 
 ```bash
-curl -X POST https://your-deployment.onrender.com/api/moderate \
+curl -X POST https://content-moderation-api-t7xy.onrender.com/api/moderate \
   -H "Content-Type: application/json" \
   -H "X-API-Key: your-key-if-set" \
   -d '{"text": "the content to check"}'
